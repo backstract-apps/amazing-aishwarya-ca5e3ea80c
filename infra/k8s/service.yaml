@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: amazing-aishwarya-ca5e3ea80c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: amazing-aishwarya-ca5e3ea80c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
